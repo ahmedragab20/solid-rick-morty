@@ -1,0 +1,40 @@
+{
+    "name": "example-with-tailwindcss",
+    "type": "module",
+    "scripts": {
+        "dev": "vinxi dev",
+        "build": "vinxi build",
+        "start": "vinxi start",
+        "storybook": "storybook dev -p 6006",
+        "build-storybook": "storybook build",
+        "test": "vitest run",
+        "test:watch": "vitest --watch",
+        "test:coverage": "vitest --coverage"
+    },
+    "dependencies": {
+        "@solidjs/router": "^0.15.0",
+        "@solidjs/start": "^1.1.0",
+        "solid-js": "^1.9.5",
+        "vinxi": "^0.5.7"
+    },
+    "devDependencies": {
+        "@solidjs/testing-library": "^0.8.10",
+        "@tailwindcss/vite": "^4.0.7",
+        "@testing-library/jest-dom": "^6.9.1",
+        "@testing-library/user-event": "^14.6.1",
+        "@vitest/browser-playwright": "^4.0.16",
+        "@vitest/coverage-v8": "^4.0.16",
+        "jsdom": "^27.4.0",
+        "playwright": "^1.57.0",
+        "storybook": "^10.1.11",
+        "storybook-solidjs-vite": "^10.0.9",
+        "tailwind-merge": "^3.4.0",
+        "tailwind-variants": "^3.2.2",
+        "tailwindcss": "^4.0.7",
+        "vite-plugin-solid": "^2.11.10",
+        "vitest": "^4.0.16"
+    },
+    "engines": {
+        "node": ">=22"
+    }
+}
